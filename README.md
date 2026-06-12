@@ -8,6 +8,8 @@ Amma, Paati, children, memory loss patients ku safety device aniya vecha "Idhu e
 ### My Solution: SafeNet Design 2
 Double S flower = Hidden 'S' for Smirithi. Center diamond = 3-Tap SOS button.
 
+### Final Product Design
+![SafeNet Design 2 Final Poster](design2-final.png.jpg)
 ### Key Features:
 1. **3-Tap Diamond SOS** - Center tap 3 times
 2. **Chain Snatch Detection** - Force ah pull panna alert 
